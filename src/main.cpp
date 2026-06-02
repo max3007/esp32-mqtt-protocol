@@ -1,6 +1,6 @@
 #include <Arduino.h>
 #include "messaggi.h"
-#include "wiFi_connect.h"
+#include "wifi_connect.h"
 #include "sensori.h"
 #include "SPIFFS.h"
 

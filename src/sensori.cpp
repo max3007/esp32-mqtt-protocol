@@ -1,5 +1,3 @@
-#ifndef SENSORI_H
-#define SENSORI_H
 #include "sensori.h"
 #include "espsensor.h"
 #include "pinSetup.h"
@@ -41,5 +39,3 @@ DynamicJsonDocument SensorValue()
 {
     return espsensor.jsonSensorValues();
 }
-
-#endif

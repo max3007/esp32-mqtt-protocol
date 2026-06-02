@@ -1,7 +1,7 @@
 #include "messaggi.h"
 #include <PubSubClient.h>
 #include <WiFi.h>
-#include "wiFi_connect.h"
+#include "wifi_connect.h"
 #include "secrets.h"
 #include <ArduinoJson.h>
 #include "pinSetup.h"

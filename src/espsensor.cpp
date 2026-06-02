@@ -22,8 +22,8 @@ void ESPSENSOR::init()
 {
     dht.begin();
 
-    //   lettura file Allarmi Sensore
-    float *alarms = readSensorAlarmFile(SPIFFS, "/alarmSensor.txt");
+    //   lettura file Allarmi Sensore (aggiorna direttamente il membro alarms[])
+    readSensorAlarmFile(SPIFFS, "/alarmSensor.txt");
 }
 
 float ESPSENSOR::getHumidity()
