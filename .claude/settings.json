@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git status:*)",
+      "Bash(git diff:*)",
+      "Bash(git log:*)",
+      "Bash(git show:*)",
+      "Bash(rg:*)",
+      "Bash(fd:*)",
+      "Bash(ls:*)",
+      "Bash(tree:*)",
+      "Bash(pio run)",
+      "Bash(pio run -t clean)",
+      "Bash(pio device monitor:*)",
+      "Bash(pio device list)"
+    ]
+  }
+}
